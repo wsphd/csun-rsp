@@ -122,9 +122,9 @@
 * D-Wave LEAP Quantum Launchpad/D-Wave Learn Program (D-Wave)
 
 * Although perhaps not widely known...
-  * ,,, all of these resources can be used by students for research, including undergraduates
-  * ,,, nearly all of these resources can be used by faculty and students for instruction
-  * ,,, "science driver" means, in practice, "scientific method" (i.e., a broader definition than for an NSF grant/award proposal)
+  * ... all of these resources can be used by students for research, including undergraduates
+  * ... nearly all of these resources can be used by faculty and students for instruction
+  * ... "science driver" means, in practice, "scientific method" (i.e., a broader definition than for an NSF grant/award proposal)
 
 * HPC-related NSF initiatives
   * National Artificial Intelligence Research Resource (NAIRR) Pilot
