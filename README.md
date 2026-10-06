@@ -66,6 +66,7 @@
   * CSU Chancellor's Office - Matt Hughes (Infrastructure), Kendra Ard (Applications), Carol Kiliany (Systemwide RCTA group coordination)
   * Cal Poly Humboldt - Ravi Chalasani (Applications), Casey Hefner (Infrastructure), A. Cade Webb (Admin), Bethany Gilden (Admin), Brian Campbell (Applications)
   * Cal Poly Pomona - Alex Harwood (Admin), David Drivdahl (Applications), Curtis Carpenter (Infrastructure and Applications)
+  * Cal Poly SLO - Brian Spolarich (Admin)
   * CSU Bakersfield - Alberto Cruz (Applications), Brian Chen (Admin), Chris Diniz (Admin), Charles Lam (Applications), Ernest Richards (Infrastructure), Nick Rowland (Infrastructure), Joe Nailor (Infrastructure), Jaimi Paschal (Applications), Anjana Yatawara (Applications)
   * CSU Chico - Scott Clavarie (Infrastructure), Elbert Chan (Infrastructure)
   * CSU Dominguez Hills - Bill Elbettar (Infrastructure and Applications)
