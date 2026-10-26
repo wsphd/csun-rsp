@@ -1,7 +1,7 @@
 # High-Performance Computing (Resources and Capabilities)
 
 
-![https://github.com/wsphd/csun-hpc](images/qr.svg "https://github.com/wsphd/csun-rsp")\
+![https://github.com/wsphd/csun-rsp](images/qr.svg "https://github.com/wsphd/csun-rsp")\
 <https://github.com/wsphd/csun-rsp/>
 
 **High-Performance Computing (Resources and Capabilities)**\
